@@ -11,7 +11,13 @@
 
   </div>
 
-  <nav>
+
+  <button class="menu-btn" id="menuBtn">
+    ☰
+  </button>
+
+
+  <nav id="navMenu">
 
     <a href="#home">Home</a>
 
@@ -27,179 +33,309 @@
 
     <a href="#contact">Contact</a>
 
-    <a href="#donate" class="donate-btn">Donate</a>
+    <a href="#donate" class="donate-btn">
+      Donate
+    </a>
 
   </nav>
 
+
 </header>
+
+
+<script>
+
+const menuBtn = document.getElementById("menuBtn");
+const navMenu = document.getElementById("navMenu");
+
+menuBtn?.addEventListener("click",()=>{
+
+  navMenu?.classList.toggle("show");
+
+});
+
+
+document.querySelectorAll("nav a").forEach(link=>{
+
+  link.addEventListener("click",()=>{
+
+    navMenu?.classList.remove("show");
+
+  });
+
+});
+
+
+</script>
+
+
 
 <style>
 
+
 *{
-  box-sizing:border-box;
+box-sizing:border-box;
 }
+
 
 html{
-  scroll-behavior:smooth;
+scroll-behavior:smooth;
 }
 
+
 body{
-  margin:0;
-  font-family:Arial, Helvetica, sans-serif;
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+overflow-x:hidden;
 }
+
+
 
 .navbar{
 
-  position:sticky;
-  top:0;
-  z-index:1000;
+position:sticky;
+top:0;
 
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
+z-index:1000;
 
-  padding:18px 50px;
+display:flex;
 
-  background:rgba(255,255,255,.97);
+justify-content:space-between;
 
-  backdrop-filter:blur(10px);
+align-items:center;
 
-  box-shadow:0 4px 18px rgba(0,0,0,.08);
+padding:15px 50px;
+
+background:white;
+
+box-shadow:0 4px 18px rgba(0,0,0,.08);
 
 }
+
+
 
 .brand{
 
-  display:flex;
-  align-items:center;
-  gap:18px;
+display:flex;
+
+align-items:center;
+
+gap:15px;
 
 }
+
+
 
 .brand img{
 
-  width:75px;
-  height:75px;
-  object-fit:contain;
+width:75px;
+
+height:75px;
+
+object-fit:contain;
 
 }
+
+
 
 .brand-text h2{
 
-  margin:0;
-  color:#1E4D8C;
-  font-size:24px;
+margin:0;
+
+color:#1E4D8C;
+
+font-size:24px;
 
 }
+
+
 
 .brand-text p{
 
-  margin:4px 0 0;
-  color:#666;
-  font-size:15px;
+margin:5px 0 0;
+
+color:#666;
+
+font-size:14px;
 
 }
+
+
 
 nav{
 
-  display:flex;
-  align-items:center;
-  gap:28px;
+display:flex;
+
+align-items:center;
+
+gap:25px;
 
 }
+
+
 
 nav a{
 
-  text-decoration:none;
-  color:#1E4D8C;
-  font-weight:600;
-  position:relative;
-  transition:.3s;
+text-decoration:none;
+
+color:#1E4D8C;
+
+font-weight:600;
 
 }
 
-nav a::after{
 
-  content:"";
-  position:absolute;
-  left:0;
-  bottom:-6px;
-
-  width:0;
-  height:3px;
-
-  background:#D4A017;
-
-  transition:.3s;
-
-}
 
 nav a:hover{
 
-  color:#2E7D32;
+color:#2E7D32;
 
 }
 
-nav a:hover::after{
 
-  width:100%;
-
-}
 
 .donate-btn{
 
-  background:#D4A017;
-  color:white !important;
+background:#D4A017;
 
-  padding:12px 22px;
+padding:12px 22px;
 
-  border-radius:8px;
+border-radius:8px;
 
-}
-
-.donate-btn::after{
-
-  display:none;
+color:white !important;
 
 }
 
-.donate-btn:hover{
 
-  background:#b8870f;
-  color:white !important;
+
+.menu-btn{
+
+display:none;
+
+background:#1E4D8C;
+
+color:white;
+
+border:none;
+
+font-size:28px;
+
+padding:8px 12px;
+
+border-radius:6px;
+
+cursor:pointer;
 
 }
 
-@media(max-width:1000px){
+
+
+
+/* MOBILE DESIGN */
+
+@media(max-width:900px){
+
 
 .navbar{
 
-flex-direction:column;
+padding:12px 20px;
 
-gap:20px;
-
-padding:20px;
+flex-wrap:wrap;
 
 }
 
+
+
 .brand{
 
+gap:10px;
+
+}
+
+
+
+.brand img{
+
+width:55px;
+
+height:55px;
+
+}
+
+
+
+.brand-text h2{
+
+font-size:16px;
+
+}
+
+
+
+.brand-text p{
+
+font-size:11px;
+
+}
+
+
+
+.menu-btn{
+
+display:block;
+
+}
+
+
+
+nav{
+
+display:none;
+
+width:100%;
+
 flex-direction:column;
+
+background:white;
+
+padding:20px 0;
+
+gap:20px;
 
 text-align:center;
 
 }
 
-nav{
 
-flex-wrap:wrap;
 
-justify-content:center;
+nav.show{
 
-gap:18px;
+display:flex;
 
 }
 
+
+
+nav a{
+
+font-size:16px;
+
 }
+
+
+
+.donate-btn{
+
+width:120px;
+
+margin:auto;
+
+}
+
+
+
+}
+
+
 
 </style>
