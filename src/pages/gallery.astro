@@ -1,0 +1,156 @@
+---
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<Header />
+
+<section class="hero">
+
+<h1>Gallery</h1>
+
+<p>
+
+Capturing moments of compassion, hope and transformation.
+
+</p>
+
+</section>
+
+<section class="gallery">
+
+<div class="photo">
+
+<div class="placeholder">
+
+Education
+
+</div>
+
+</div>
+
+<div class="photo">
+
+<div class="placeholder">
+
+Women's Empowerment
+
+</div>
+
+</div>
+
+<div class="photo">
+
+<div class="placeholder">
+
+Community Development
+
+</div>
+
+</div>
+
+<div class="photo">
+
+<div class="placeholder">
+
+Health Promotion
+
+</div>
+
+</div>
+
+<div class="photo">
+
+<div class="placeholder">
+
+Volunteers
+
+</div>
+
+</div>
+
+<div class="photo">
+
+<div class="placeholder">
+
+Children
+
+</div>
+
+</div>
+
+</section>
+
+<Footer />
+
+<style>
+
+.hero{
+
+background:linear-gradient(135deg,#1E4D8C,#2E7D32);
+
+padding:120px 8%;
+
+color:white;
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:58px;
+
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:24px;
+
+}
+
+.gallery{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+gap:30px;
+
+padding:100px 8%;
+
+}
+
+.placeholder{
+
+height:260px;
+
+background:#dddddd;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+border-radius:18px;
+
+font-size:28px;
+
+font-weight:bold;
+
+color:#666;
+
+transition:.3s;
+
+}
+
+.placeholder:hover{
+
+transform:scale(1.03);
+
+}
+
+</style>

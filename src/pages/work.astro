@@ -1,0 +1,231 @@
+---
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<Header />
+
+<section class="hero">
+
+<div class="content">
+
+<h1>Our Work</h1>
+
+<p>
+
+Creating lasting change through compassionate action and community-driven development.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="intro">
+
+<h2>Building Stronger Communities</h2>
+
+<p>
+
+Compassion Bridge Initiative Uganda works alongside vulnerable individuals,
+families and communities to create opportunities that restore dignity,
+promote self-reliance and improve quality of life.
+
+Our programmes are designed to respond to the real needs of the communities
+we serve while building sustainable solutions for future generations.
+
+</p>
+
+</section>
+
+<section class="programs">
+
+<div class="card">
+
+<h2>📚 Education</h2>
+
+<p>
+
+Helping vulnerable children remain in school through educational support,
+school partnerships and community initiatives.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>❤️ Health Promotion</h2>
+
+<p>
+
+Promoting healthier communities through awareness campaigns,
+health education and preventive community programmes.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>👩 Women's Empowerment</h2>
+
+<p>
+
+Supporting widows and vulnerable women through skills,
+income generation and community support programmes.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🌾 Livelihood Development</h2>
+
+<p>
+
+Helping families improve household income through sustainable
+livelihood initiatives and community enterprises.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🛠 Vocational Skills</h2>
+
+<p>
+
+Equipping youth and vulnerable adults with practical skills
+that create employment and self-reliance.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🤝 Community Development</h2>
+
+<p>
+
+Working hand in hand with local communities to build
+stronger, healthier and more resilient societies.
+
+</p>
+
+</div>
+
+</section>
+
+<Footer />
+
+<style>
+
+.hero{
+
+background:linear-gradient(135deg,#1E4D8C,#2E7D32);
+
+padding:120px 8%;
+
+text-align:center;
+
+color:white;
+
+}
+
+.hero h1{
+
+font-size:60px;
+
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:24px;
+
+}
+
+.intro{
+
+max-width:950px;
+
+margin:auto;
+
+padding:90px 8%;
+
+text-align:center;
+
+}
+
+.intro h2{
+
+font-size:42px;
+
+color:#1E4D8C;
+
+margin-bottom:25px;
+
+}
+
+.intro p{
+
+font-size:21px;
+
+line-height:1.9;
+
+color:#555;
+
+}
+
+.programs{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+gap:35px;
+
+padding:0 8% 100px;
+
+}
+
+.card{
+
+background:#F8F6F1;
+
+padding:40px;
+
+border-radius:18px;
+
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.card h2{
+
+color:#1E4D8C;
+
+margin-bottom:20px;
+
+}
+
+.card p{
+
+line-height:1.8;
+
+color:#555;
+
+}
+
+</style>

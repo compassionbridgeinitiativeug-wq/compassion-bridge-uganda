@@ -1,0 +1,205 @@
+<header class="navbar">
+
+  <div class="brand">
+
+    <img src="/logocbiu.png" alt="Compassion Bridge Initiative Uganda Logo" />
+
+    <div class="brand-text">
+      <h2>Compassion Bridge Initiative Uganda</h2>
+      <p>Restoring Dignity. Building Futures.</p>
+    </div>
+
+  </div>
+
+  <nav>
+
+    <a href="#home">Home</a>
+
+    <a href="#about">About Us</a>
+
+    <a href="#programs">Our Work</a>
+
+    <a href="#impact">Our Impact</a>
+
+    <a href="#leadership">Leadership</a>
+
+    <a href="#partners">Partners</a>
+
+    <a href="#contact">Contact</a>
+
+    <a href="#donate" class="donate-btn">Donate</a>
+
+  </nav>
+
+</header>
+
+<style>
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+.navbar{
+
+  position:sticky;
+  top:0;
+  z-index:1000;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:18px 50px;
+
+  background:rgba(255,255,255,.97);
+
+  backdrop-filter:blur(10px);
+
+  box-shadow:0 4px 18px rgba(0,0,0,.08);
+
+}
+
+.brand{
+
+  display:flex;
+  align-items:center;
+  gap:18px;
+
+}
+
+.brand img{
+
+  width:75px;
+  height:75px;
+  object-fit:contain;
+
+}
+
+.brand-text h2{
+
+  margin:0;
+  color:#1E4D8C;
+  font-size:24px;
+
+}
+
+.brand-text p{
+
+  margin:4px 0 0;
+  color:#666;
+  font-size:15px;
+
+}
+
+nav{
+
+  display:flex;
+  align-items:center;
+  gap:28px;
+
+}
+
+nav a{
+
+  text-decoration:none;
+  color:#1E4D8C;
+  font-weight:600;
+  position:relative;
+  transition:.3s;
+
+}
+
+nav a::after{
+
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+
+  width:0;
+  height:3px;
+
+  background:#D4A017;
+
+  transition:.3s;
+
+}
+
+nav a:hover{
+
+  color:#2E7D32;
+
+}
+
+nav a:hover::after{
+
+  width:100%;
+
+}
+
+.donate-btn{
+
+  background:#D4A017;
+  color:white !important;
+
+  padding:12px 22px;
+
+  border-radius:8px;
+
+}
+
+.donate-btn::after{
+
+  display:none;
+
+}
+
+.donate-btn:hover{
+
+  background:#b8870f;
+  color:white !important;
+
+}
+
+@media(max-width:1000px){
+
+.navbar{
+
+flex-direction:column;
+
+gap:20px;
+
+padding:20px;
+
+}
+
+.brand{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+nav{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:18px;
+
+}
+
+}
+
+</style>
