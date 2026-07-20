@@ -1,4 +1,4 @@
-<section class="programs">
+<section id="programs" class="programs">
 
   <div class="heading">
 
@@ -7,11 +7,9 @@
     <h2>Transforming Lives Through Compassion</h2>
 
     <p class="intro">
-
       Every programme we implement is designed to restore dignity,
       create opportunities and empower communities to become resilient
       and self-reliant.
-
     </p>
 
   </div>
@@ -19,105 +17,63 @@
   <div class="grid">
 
     <div class="card">
-
       <div class="icon">📚</div>
-
       <h3>Education</h3>
-
       <p>
-
         Supporting vulnerable children to access quality education,
         remain in school and build brighter futures.
-
       </p>
-
       <a href="/work">Learn More →</a>
-
     </div>
 
     <div class="card">
-
       <div class="icon">❤️</div>
-
       <h3>Health Promotion</h3>
-
       <p>
-
         Promoting healthier communities through awareness,
         prevention and community health initiatives.
-
       </p>
-
       <a href="/work">Learn More →</a>
-
     </div>
 
     <div class="card">
-
       <div class="icon">👩</div>
-
       <h3>Women's Empowerment</h3>
-
       <p>
-
         Helping widows and vulnerable women gain skills,
         confidence and sustainable sources of income.
-
       </p>
-
       <a href="/work">Learn More →</a>
-
     </div>
 
     <div class="card">
-
       <div class="icon">🌾</div>
-
       <h3>Livelihood Development</h3>
-
       <p>
-
         Supporting families with practical livelihood initiatives
         that improve household income and resilience.
-
       </p>
-
       <a href="/work">Learn More →</a>
-
     </div>
 
     <div class="card">
-
       <div class="icon">🛠</div>
-
       <h3>Vocational Skills</h3>
-
       <p>
-
         Equipping young people and vulnerable adults with practical
         skills that lead to employment and self-reliance.
-
       </p>
-
       <a href="/work">Learn More →</a>
-
     </div>
 
     <div class="card">
-
       <div class="icon">🤝</div>
-
       <h3>Community Development</h3>
-
       <p>
-
         Working hand in hand with communities to create
         sustainable solutions for long-term development.
-
       </p>
-
       <a href="/work">Learn More →</a>
-
     </div>
 
   </div>
@@ -127,139 +83,118 @@
 <style>
 
 .programs{
-
-padding:110px 8%;
-
-background:white;
-
+padding:100px 8%;
+background:#fff;
 }
 
 .heading{
-
-text-align:center;
-
-max-width:900px;
-
+max-width:850px;
 margin:auto;
-
-margin-bottom:70px;
-
+text-align:center;
+margin-bottom:60px;
 }
 
 .small-title{
-
 color:#D4A017;
-
 font-weight:bold;
-
 letter-spacing:2px;
-
 margin-bottom:15px;
-
 }
 
 .heading h2{
-
-font-size:50px;
-
+font-size:48px;
 color:#1E4D8C;
-
-margin-bottom:25px;
-
+margin-bottom:20px;
 }
 
 .intro{
-
-font-size:21px;
-
-line-height:1.9;
-
+font-size:20px;
+line-height:1.8;
 color:#555;
-
 }
 
 .grid{
-
 display:grid;
-
-grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
-
-gap:35px;
-
+grid-template-columns:repeat(3,1fr);
+gap:30px;
 }
 
 .card{
-
 background:#F8F6F1;
-
-padding:40px;
-
+padding:35px;
 border-radius:18px;
-
-transition:.35s;
-
-box-shadow:0 10px 25px rgba(0,0,0,.05);
-
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+transition:.3s;
 }
 
 .card:hover{
-
-transform:translateY(-10px);
-
-box-shadow:0 20px 40px rgba(0,0,0,.12);
-
+transform:translateY(-8px);
 }
 
 .icon{
-
-font-size:50px;
-
-margin-bottom:20px;
-
+font-size:48px;
+margin-bottom:15px;
 }
 
 .card h3{
-
-font-size:28px;
-
 color:#1E4D8C;
-
-margin-bottom:18px;
-
+font-size:28px;
+margin-bottom:15px;
 }
 
 .card p{
-
 line-height:1.8;
-
 color:#555;
-
-margin-bottom:25px;
-
+margin-bottom:20px;
 }
 
 .card a{
-
-text-decoration:none;
-
-font-weight:bold;
-
 color:#2E7D32;
+font-weight:bold;
+text-decoration:none;
+}
+
+/* TABLET */
+
+@media (max-width:992px){
+
+.grid{
+grid-template-columns:repeat(2,1fr);
+}
 
 }
 
-.card a:hover{
+/* PHONE */
 
-color:#D4A017;
+@media (max-width:768px){
 
+.programs{
+padding:70px 20px;
 }
-
-@media(max-width:900px){
 
 .heading h2{
+font-size:34px;
+}
 
-font-size:40px;
+.intro{
+font-size:17px;
+}
 
+.grid{
+grid-template-columns:1fr;
+gap:20px;
+}
+
+.card{
+padding:25px;
+}
+
+.card h3{
+font-size:24px;
+}
+
+.card p{
+font-size:16px;
 }
 
 }
