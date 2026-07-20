@@ -1,120 +1,70 @@
-<section class="leadership">
+<section id="leadership" class="leadership">
 
   <div class="heading">
 
-    <p class="small-title">
+    <span class="small-title">
       OUR LEADERSHIP
-    </p>
+    </span>
 
     <h2>
-      Meet the Team Behind the Mission
+      Dedicated People.<br>
+      Shared Vision.
     </h2>
 
     <p>
-      Compassion Bridge Initiative Uganda is led by dedicated individuals who
-      are passionate about restoring dignity, creating opportunity and building
-      resilient communities across Uganda.
+      Compassion Bridge Initiative Uganda is led by committed individuals who
+      are passionate about serving vulnerable communities with integrity,
+      compassion and excellence.
     </p>
 
   </div>
 
   <div class="leaders">
 
-    <!-- Peter Waiswa -->
-
     <div class="leader">
 
-      <img
-        src="/director.png"
-        alt="Peter Waiswa"
-      >
+      <img src="/director.png" alt="Peter Waiswa">
 
       <h3>Peter Waiswa</h3>
 
-      <h4>Director</h4>
+      <span>Director</span>
 
       <p>
-        Peter Waiswa is an accountant by profession and a compassionate
-        community leader. He is the founder of Such As I Have Foundation and
-        serves as the Uganda National Coordinator of the Global Compassion
-        Coalition Connectors Programme. He is passionate about serving
-        vulnerable children and empowering communities through sustainable
-        development.
+        Provides strategic leadership, oversees programmes and partnerships,
+        and ensures that every initiative remains focused on restoring dignity
+        and building sustainable futures.
       </p>
 
     </div>
 
-
-
-    <!-- Christine Wamwanina -->
-
     <div class="leader">
 
-      <img
-        src="/christine.png"
-        alt="Christine Wamwanina"
-      >
+      <img src="/placeholder-person.jpg" alt="Leadership Member">
 
-      <h3>Christine Wamwanina</h3>
+      <h3>Leadership Team</h3>
 
-      <h4>Co-founder & Treasurer</h4>
+      <span>Programme Coordination</span>
 
       <p>
-        Christine Wamwanina is a graduate teacher and passionate advocate for
-        vulnerable women and children. She co-founded Compassion Bridge
-        Initiative Uganda, serves as Treasurer and heads the Women's Department.
-        She is the initiator of the Widows Programme and believes in empowering
-        women through compassion and sustainable livelihoods.
+        Working alongside the Director to coordinate education,
+        health promotion, livelihoods, community development
+        and organisational growth.
       </p>
 
     </div>
 
-
-
-    <!-- Nakato Faridah -->
-
     <div class="leader">
 
-      <div class="placeholder">
-        PHOTO
-      </div>
+      <img src="/placeholder-person.jpg" alt="Community Volunteers">
 
-      <h3>Nakato Faridah</h3>
+      <h3>Community Volunteers</h3>
 
-      <h4>Chairperson</h4>
+      <span>Field Support</span>
 
       <p>
-        Nakato Faridah holds a Degree in Social Work and has extensive
-        experience working with community organisations, schools and hospitals.
-        She is a strong advocate for the rights of children and women and
-        continues to provide leadership in community development throughout
-        Kamuli District.
-      </p>
-
-    </div>
-
-
-
-    <!-- Andrew Sembela -->
-
-    <div class="leader">
-
-      <img
-        src="/andrew.png"
-        alt="Andrew Sembela"
-      >
-
-      <h3>Andrew Sembela</h3>
-
-      <h4>Vice Chairperson & Co-founder</h4>
-
-      <p>
-        Andrew Sembela holds a Degree in Business Administration and currently
-        works with Airtel Uganda as a Marketing Manager. He has worked with
-        several organisations supporting vulnerable children and communities.
-        He also serves as Chairperson of the Bulogo Connectors Group under the
-        Global Compassion Coalition and is passionate about leadership,
-        compassion and community transformation.
+        Passionate volunteers who work directly with families,
+        children and communities to ensure that every programme
+        reaches those who need it most.
       </p>
 
     </div>
@@ -127,25 +77,27 @@
 
 .leadership{
 
-padding:110px 8%;
+padding:100px 8%;
 
-background:white;
+background:#F8F6F1;
 
 }
 
 .heading{
 
-max-width:900px;
+max-width:850px;
 
 margin:auto;
 
 text-align:center;
 
-margin-bottom:70px;
+margin-bottom:60px;
 
 }
 
 .small-title{
+
+display:block;
 
 color:#D4A017;
 
@@ -165,6 +117,8 @@ color:#1E4D8C;
 
 margin-bottom:20px;
 
+line-height:1.2;
+
 }
 
 .heading p{
@@ -181,90 +135,65 @@ color:#555;
 
 display:grid;
 
-grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+grid-template-columns:repeat(3,1fr);
 
-gap:35px;
+gap:30px;
 
 }
 
 .leader{
 
-background:#F8F6F1;
+background:white;
 
 padding:35px;
 
-border-radius:20px;
+border-radius:18px;
 
 text-align:center;
 
-box-shadow:0 15px 35px rgba(0,0,0,.08);
+box-shadow:0 10px 25px rgba(0,0,0,.08);
 
-transition:.35s;
+transition:.3s;
 
 }
 
 .leader:hover{
 
-transform:translateY(-10px);
-
-box-shadow:0 20px 45px rgba(0,0,0,.15);
+transform:translateY(-8px);
 
 }
 
-.leader img,
-.placeholder{
+.leader img{
 
-width:180px;
+width:170px;
 
-height:180px;
+height:170px;
 
 border-radius:50%;
 
 object-fit:cover;
 
-margin:auto;
-
-margin-bottom:25px;
-
-border:6px solid white;
-
-box-shadow:0 10px 25px rgba(0,0,0,.15);
-
-}
-
-.placeholder{
-
-display:flex;
-
-justify-content:center;
-
-align-items:center;
-
-background:#d9d9d9;
-
-color:#777;
-
-font-weight:bold;
-
-font-size:18px;
+margin-bottom:20px;
 
 }
 
 .leader h3{
 
-font-size:28px;
-
 color:#1E4D8C;
 
-margin-bottom:6px;
+font-size:28px;
+
+margin-bottom:8px;
 
 }
 
-.leader h4{
+.leader span{
 
-font-size:18px;
+display:block;
 
 color:#2E7D32;
+
+font-weight:bold;
 
 margin-bottom:20px;
 
@@ -272,25 +201,71 @@ margin-bottom:20px;
 
 .leader p{
 
-font-size:17px;
+color:#555;
 
 line-height:1.8;
 
-color:#555;
+}
+
+/* Tablet */
+
+@media(max-width:992px){
+
+.leaders{
+
+grid-template-columns:repeat(2,1fr);
 
 }
 
-@media(max-width:900px){
+}
+
+/* Phone */
+
+@media(max-width:768px){
+
+.leadership{
+
+padding:70px 20px;
+
+}
 
 .heading h2{
 
-font-size:38px;
+font-size:34px;
 
 }
 
 .heading p{
 
-font-size:18px;
+font-size:17px;
+
+}
+
+.leaders{
+
+grid-template-columns:1fr;
+
+gap:25px;
+
+}
+
+.leader{
+
+padding:25px;
+
+}
+
+.leader img{
+
+width:140px;
+
+height:140px;
+
+}
+
+.leader h3{
+
+font-size:24px;
 
 }
 
